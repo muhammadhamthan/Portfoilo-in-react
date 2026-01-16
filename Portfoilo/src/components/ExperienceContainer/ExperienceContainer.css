@@ -1,0 +1,16 @@
+.experiencecontainer{
+    display:flex;
+    flex-direction:column;
+    color:white;
+    justify-content: center;
+    align-items: center;
+    margin:200px 0;
+}
+
+.experiencecontainer__info{
+    height: 300px;
+    width: 80vw;
+    display:flex;
+    justify-content:space-evenly;
+    align-items: center;
+}
